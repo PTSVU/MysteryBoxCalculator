@@ -12,7 +12,7 @@
 
 ### 2. Curse of the Allflame Mystery Box
 
-<img width="920" height="150" alt="Curse of the Allflame Mystery Box" src="assets/Curse_of_the_Allflame.webp" />
+<img width="920" alt="Curse of the Allflame Mystery Box" src="assets/Curse_of_the_Allflame.webp" />
 
 ### 3. Return of the Ancients Mystery Box
 
